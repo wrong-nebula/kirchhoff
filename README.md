@@ -1,7 +1,5 @@
-# KIRCHHOFF // JIT — built site
+# Open Circuit (formerly Kirchhoff // JIT): redirect
 
-Static production build of the KIRCHHOFF // JIT modular analog synth studio, served by GitHub Pages:
+The modular analog synth studio now lives at **https://opencircuit.wrong.systems/**.
 
-**https://wrong-nebula.github.io/kirchhoff/**
-
-Everything here is generated (`npm run build:pages` in the source project). Do not edit these files by hand.
+This repository only keeps the old GitHub Pages address, https://wrong-nebula.github.io/kirchhoff/, redirecting there.
